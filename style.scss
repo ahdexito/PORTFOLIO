@@ -1,0 +1,148 @@
+$col-light: #FFFFFF;
+$col-shadow: rgba(0, 0, 0, 0.5);
+
+$col-1: #709380;
+$col-1-dark: #384A40;
+$col-1-light: #C8FADE;
+
+$col-2: #736BA5;
+$col-2-dark: #3A3653;
+$col-2-light: #D6CFFF;
+
+$col-3: #BF6380;
+$col-3-dark: #603240;
+$col-3-light: #e7b2c3;
+
+$col-4: #85B0BC;
+$col-4-dark: #43585E;
+$col-4-light: #c3e6f0;
+
+$col-5: #D7905E;
+$col-5-dark: #6C482F;
+$col-5-light: #e2ba9e;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#inicio {
+    background-color: $col-1;
+
+    header nav {
+        background-color: $col-1-dark;
+    }
+}
+
+#estudios {
+    background-color: $col-2;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    position: fixed;
+    top: 1%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 98%;
+
+    nav {
+        width: 100%;
+
+        ul {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            list-style-type: none;
+            padding: 10px;
+            background-color: $col-light;
+            border-radius: 50px;
+            box-shadow: $col-shadow 0 5px;
+            
+            li {
+                width: 50px;
+                height: 50px;
+                transition: all 0.3s ease;
+
+                &:has(a.activo) {
+                    flex-grow: 1;
+                    width: auto;
+                }
+
+                a {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    background-color: $col-1-dark;
+                    width: 100%;
+                    height: 100%;
+                    padding: 5px;
+                    border-radius: 100px;
+                    text-decoration: none;
+
+                    i {
+                        color: $col-light;
+                        font-size: 1.8em;
+                    }
+
+                    span {
+                        display: none;
+                    }
+
+                    &.activo {
+                        gap: 15px;
+                        justify-content: flex-start;
+                        padding-left: 15px;
+
+                        span {
+                            display: inline;
+                            color: $col-light;
+                            font-size: 1.5em;
+                        }
+                    }
+                }
+            }
+        }
+    } 
+
+    .config {
+        display: flex;
+        gap: 10px;
+        
+        a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 70px;
+            height: 70px;
+            padding: 10px;
+            background-color: $col-light;
+            border-radius: 50px;
+            box-shadow: $col-shadow 0 5px;
+            text-decoration: none;
+
+            i {
+                font-size: 2.3em;
+                color: $col-1-dark;
+            }
+        }
+    }
+}
+
+main {
+    width: 100%;
+
+    section {
+        width: 100%;
+        min-height: 100vh;
+        padding: 100px 20px 20px;
+    }
+}
